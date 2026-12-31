@@ -132,7 +132,7 @@ export default function App(): JSX.Element {
           </div>
           <div className="flex items-center gap-2 text-sm text-slate-500">
             <Spinner />
-            {t('Загрузка CraftPulse…')}
+            {t('Загрузка ServerCraft…')}
           </div>
         </div>
       </div>
@@ -199,7 +199,7 @@ export default function App(): JSX.Element {
                 <p className="mt-2 max-w-md text-sm leading-relaxed text-slate-500">
                   {servers.length === 0
                     ? t(
-                        'Paper, Purpur, Folia, Fabric, Forge, NeoForge, Mohist, Banner, Magma, Sponge или прокси Velocity / BungeeCord / Waterfall — выберите ядро, версию и CraftPulse установит всё сам.'
+                        'Paper, Purpur, Folia, Fabric, Forge, NeoForge, Mohist, Banner, Magma, Sponge или прокси Velocity / BungeeCord / Waterfall — выберите ядро, версию и ServerCraft установит всё сам.'
                       )
                     : t('Выберите сервер в списке слева или создайте новый.')}
                 </p>

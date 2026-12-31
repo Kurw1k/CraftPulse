@@ -546,7 +546,7 @@ export function InstalledModsTab({
           <p className="text-sm text-slate-500">{t('Пока ничего не установлено.')}</p>
           <p className="mt-1 text-xs text-slate-600">
             {t(
-              'Откройте «{tab}» и установите {noun} — CraftPulse запомнит источник и версию. Вручную добавленные .jar тоже появятся здесь.',
+              'Откройте «{tab}» и установите {noun} — ServerCraft запомнит источник и версию. Вручную добавленные .jar тоже появятся здесь.',
               { tab: vocab.catalogTab, noun: vocab.noun }
             )}
           </p>

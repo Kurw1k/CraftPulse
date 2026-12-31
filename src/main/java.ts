@@ -149,7 +149,7 @@ function candidateRoots(): string[] {
     if (home) {
       roots.add(path.join(home, '.jdks'))
       roots.add(path.join(home, '.sdkman', 'candidates', 'java'))
-      roots.add(path.join(home, '.local', 'share', 'craftpulse', 'runtimes'))
+      roots.add(path.join(home, '.local', 'share', 'servercraft', 'runtimes'))
       roots.add(path.join(home, '.local', 'share', 'craftdeck', 'runtimes'))
     }
   }

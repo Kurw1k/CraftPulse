@@ -184,7 +184,7 @@ export function AppSettingsModal({
           <Section
             title={t('Пути данных')}
             description={t(
-              'Все файлы CraftPulse хранятся изолированно от других лаунчеров и Minecraft.'
+              'Все файлы ServerCraft хранятся изолированно от других лаунчеров и Minecraft.'
             )}
           >
             <div className="space-y-1.5">
@@ -312,7 +312,7 @@ export function AppSettingsModal({
           <Section
             title="Java"
             description={t(
-              'CraftPulse определяет системные JVM и умеет скачивать Eclipse Temurin в папку runtimes.'
+              'ServerCraft определяет системные JVM и умеет скачивать Eclipse Temurin в папку runtimes.'
             )}
             actions={
               <Button variant="ghost" size="xs" onClick={() => void refreshRuntimes()}>
@@ -339,7 +339,7 @@ export function AppSettingsModal({
                     {runtimes.map((runtime) => (
                       <option key={runtime.path} value={runtime.path}>
                         Java {runtime.major} · {runtime.vendor} ·{' '}
-                        {runtime.source === 'downloaded' ? 'CraftPulse' : t('система')}
+                        {runtime.source === 'downloaded' ? 'ServerCraft' : t('система')}
                       </option>
                     ))}
                   </select>
@@ -357,7 +357,7 @@ export function AppSettingsModal({
                     </span>
                     <span className="mt-0.5 block text-[10px] leading-relaxed text-slate-500">
                       {t(
-                        'Если для версии Minecraft нет подходящей JVM, CraftPulse загрузит Temurin.'
+                        'Если для версии Minecraft нет подходящей JVM, ServerCraft загрузит Temurin.'
                       )}
                     </span>
                   </span>
@@ -416,7 +416,7 @@ export function AppSettingsModal({
                         </span>
                         <span className="truncate font-mono text-slate-600">{runtime.version}</span>
                         <span className="ml-auto shrink-0 chip text-[9px]">
-                          {runtime.source === 'downloaded' ? 'CraftPulse' : t('система')}
+                          {runtime.source === 'downloaded' ? 'ServerCraft' : t('система')}
                         </span>
                       </div>
                     ))
@@ -540,7 +540,7 @@ export function AppSettingsModal({
 
           <Section
             title={t('О приложении')}
-            description={t('CraftPulse — локальный менеджер Minecraft-серверов.')}
+            description={t('ServerCraft — локальный менеджер Minecraft-серверов.')}
           >
             <div className="grid grid-cols-2 gap-2 text-[11px] sm:grid-cols-3">
               {[
@@ -591,12 +591,12 @@ export function AppSettingsModal({
                 <button
                   type="button"
                   onClick={() =>
-                    void window.api.app.openExternal('https://github.com/Kurw1k/CraftPulse')
+                    void window.api.app.openExternal('https://github.com/Kurw1k/ServerCraft')
                   }
-                  title="https://github.com/Kurw1k/CraftPulse"
+                  title="https://github.com/Kurw1k/ServerCraft"
                   className="mt-1 inline-flex items-center gap-1 font-semibold text-slate-200 transition hover:text-accent focus:text-accent focus:outline-none"
                 >
-                  CraftPulse
+                  ServerCraft
                   <ExternalLink className="h-3 w-3" />
                 </button>
               </div>

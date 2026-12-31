@@ -245,7 +245,7 @@ export interface InstalledMod {
   name?: string
 }
 
-/** Метаданные установленного файла, сохраняются в craftpulse.mods.json. */
+/** Метаданные установленного файла, сохраняются в servercraft.mods.json. */
 export interface InstalledModMetadata {
   filename: string
   kind: ModKind

@@ -297,7 +297,7 @@ export function CreateServerModal({
         return
       }
       if (servers.some((server) => server.port === parsed)) {
-        setError(t('Порт {port} уже занят другим сервером CraftPulse', { port: parsed }))
+        setError(t('Порт {port} уже занят другим сервером ServerCraft', { port: parsed }))
         return
       }
       portNumber = parsed
@@ -355,7 +355,7 @@ export function CreateServerModal({
           {t('Новый сервер')}
         </span>
       }
-      subtitle={t('Выберите ядро, версию и параметры — CraftPulse скачает и настроит всё сам.')}
+      subtitle={t('Выберите ядро, версию и параметры — ServerCraft скачает и настроит всё сам.')}
       footer={
         <>
           <Button variant="ghost" onClick={onClose} disabled={creating}>
@@ -617,7 +617,7 @@ export function CreateServerModal({
                 {runtimes.map((runtime) => (
                   <option key={runtime.path} value={runtime.path}>
                     Java {runtime.major} · {runtime.vendor} ·{' '}
-                    {runtime.source === 'downloaded' ? 'CraftPulse' : t('система')}
+                    {runtime.source === 'downloaded' ? 'ServerCraft' : t('система')}
                   </option>
                 ))}
               </select>
@@ -733,7 +733,7 @@ export function CreateServerModal({
 
             <Field
               label={t('Порт')}
-              hint={t('Оставьте пустым, чтобы CraftPulse выбрал свободный порт начиная с 25565.')}
+              hint={t('Оставьте пустым, чтобы ServerCraft выбрал свободный порт начиная с 25565.')}
             >
               <input
                 value={port}

@@ -71,7 +71,7 @@ export function EulaModal({
         <ol className="list-decimal space-y-2 pl-5 text-xs text-slate-500">
           <li>{t('Прочитайте текст лицензии на официальном сайте Mojang.')}</li>
           <li>
-            {t('Подтвердите согласие — CraftPulse запишет')}{' '}
+            {t('Подтвердите согласие — ServerCraft запишет')}{' '}
             <span className="font-mono text-slate-300">eula=true</span>{' '}
             {t('в eula.txt.')}
           </li>

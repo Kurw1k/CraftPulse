@@ -4,7 +4,7 @@ import { Readable, Transform } from 'node:stream'
 import { pipeline } from 'node:stream/promises'
 
 export const USER_AGENT =
-  'CraftPulse/0.1.0 (+https://github.com/Kurw1k/CraftPulse)'
+  'ServerCraft/0.1.0 (+https://github.com/Kurw1k/ServerCraft)'
 
 export interface FetchOptions {
   headers?: Record<string, string>

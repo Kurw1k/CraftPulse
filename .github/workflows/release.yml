@@ -45,7 +45,7 @@ jobs:
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: CraftPulse-${{ matrix.os }}
+          name: ServerCraft-${{ matrix.os }}
           path: release/*
 
       - name: Create GitHub Release

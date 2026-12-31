@@ -17,11 +17,11 @@ import { defaultProperties, mergeProperties, parseProperties, propertiesToRecord
 import { detectJava, resolveJava } from './java'
 import { installLoader } from './installers'
 
-const INSTANCE_FILE = 'craftpulse.json'
-const LEGACY_INSTANCE_FILES = ['craftdeck.json']
+const INSTANCE_FILE = 'servercraft.json'
+const LEGACY_INSTANCE_FILES = ['craftpulse.json', 'craftdeck.json']
 const PROPERTIES_FILE = 'server.properties'
-const MODS_META_FILE = 'craftpulse.mods.json'
-const LEGACY_MODS_META_FILES = ['craftdeck.mods.json']
+const MODS_META_FILE = 'servercraft.mods.json'
+const LEGACY_MODS_META_FILES = ['craftpulse.mods.json', 'craftdeck.mods.json']
 
 export type CreateProgress = (message: string, percent?: number) => void
 
@@ -175,7 +175,7 @@ export async function createServer(
   const port = input.port ?? (await pickPort(existing))
   if (existing.some((instance) => instance.port === port)) {
     throw new Error(
-      t('PORT_IN_USE:Порт {port} уже занят другим сервером CraftPulse', { port })
+      t('PORT_IN_USE:Порт {port} уже занят другим сервером ServerCraft', { port })
     )
   }
   if (!Number.isFinite(port) || port < 1 || port > 65535) {

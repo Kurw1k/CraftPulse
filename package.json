@@ -1,8 +1,8 @@
 {
-  "name": "craftpulse",
-  "productName": "CraftPulse",
+  "name": "servercraft",
+  "productName": "ServerCraft",
   "version": "0.1.0",
-  "description": "CraftPulse — cross-platform Minecraft server launcher",
+  "description": "ServerCraft — cross-platform Minecraft server launcher",
   "main": "./out/main/index.js",
   "author": "Kurw1k",
   "license": "MIT",

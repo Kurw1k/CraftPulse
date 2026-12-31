@@ -40,7 +40,7 @@ export const PROPERTY_SECTIONS: PropertySection[] = [
         hint: 'Проверка лицензии Mojang. Отключение опасно для публичного сервера.'
       },
       { key: 'max-players', label: 'Максимум игроков', type: 'number', min: 1, max: 1000 },
-      { key: 'motd', label: 'MOTD', type: 'text', placeholder: 'A CraftPulse Minecraft Server' },
+      { key: 'motd', label: 'MOTD', type: 'text', placeholder: 'A ServerCraft Minecraft Server' },
       {
         key: 'network-compression-threshold',
         label: 'Порог сжатия сети',

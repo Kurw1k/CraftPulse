@@ -1,6 +1,6 @@
-# CraftPulse
+# ServerCraft
 
-Cross-platform Minecraft server launcher (Windows / Linux / macOS) built with Electron, TypeScript, React and Vite.
+Cross-platform Minecraft server launcher (Windows / Linux / macOS) built with Electron, TypeScript, React and Vite — the server-side counterpart of [ClientCraft](https://github.com/Kurw1k/ClientCraft) client launcher. Formerly known as CraftPulse; existing data from `%APPDATA%/CraftPulse` is migrated automatically on first launch.
 
 **Developer: Kurw1k**
 
@@ -23,7 +23,7 @@ Cross-platform Minecraft server launcher (Windows / Linux / macOS) built with El
 - **Process kill**: semi-transparent ghost button on second layer, red on hover.
 - **server.properties editor**: visual sections + raw editor.
 - **EULA**: confirmation at creation and start, auto-writes `eula=true`.
-- **Isolated data**: `%APPDATA%/CraftPulse` on Windows, `~/.config/CraftPulse` on Linux/macOS.
+- **Isolated data**: `%APPDATA%/ServerCraft` on Windows, `~/.config/ServerCraft` on Linux/macOS.
 - **Release channels**: global checkbox settings (Releases / Betas / Alphas) filter Modrinth/CurseForge search and update checks.
 
 ## Stack

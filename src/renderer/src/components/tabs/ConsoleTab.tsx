@@ -120,7 +120,7 @@ export function ConsoleTab({
     fitRef.current = fitAddon
 
     terminal.write(
-      `\u001b[38;5;114mCraftPulse\u001b[0m \u001b[90m·\u001b[0m \u001b[1m${server.name}\u001b[0m \u001b[90m·\u001b[0m ${server.loader} ${server.mcVersion}\r\n`
+      `\u001b[38;5;114mServerCraft\u001b[0m \u001b[90m·\u001b[0m \u001b[1m${server.name}\u001b[0m \u001b[90m·\u001b[0m ${server.loader} ${server.mcVersion}\r\n`
     )
     terminal.write(
       `\u001b[90m${translate(

@@ -24,7 +24,7 @@ function createWindow(): void {
     minHeight: 680,
     show: false,
     backgroundColor: '#06090f',
-    title: 'CraftPulse',
+    title: 'ServerCraft',
     icon: appIconPath(),
     autoHideMenuBar: true,
     webPreferences: {

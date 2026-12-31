@@ -56,7 +56,7 @@ export function registerIpcHandlers(): void {
   ipcMain.handle('app:paths', () => PATHS)
 
   ipcMain.handle('app:info', () => ({
-    name: 'CraftPulse',
+    name: 'ServerCraft',
     version: app.getVersion(),
     platform: process.platform,
     arch: process.arch,

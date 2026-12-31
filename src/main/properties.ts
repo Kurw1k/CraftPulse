@@ -83,7 +83,7 @@ export const DEFAULT_SERVER_PROPERTIES: Record<string, string> = {
   'view-distance': '10',
   'simulation-distance': '10',
   'spawn-protection': '16',
-  'motd': 'A CraftPulse Minecraft Server',
+  'motd': 'A ServerCraft Minecraft Server',
   'level-name': 'world',
   'level-seed': '',
   'level-type': 'minecraft:normal',
@@ -106,7 +106,7 @@ export function defaultProperties(port: number, onlineMode = true): string {
   }
   const header = [
     '#Minecraft server properties',
-    `#Created by CraftPulse on ${new Date().toISOString()}`,
+    `#Created by ServerCraft on ${new Date().toISOString()}`,
     ''
   ]
   return `${header.join('\n')}${Object.entries(values)

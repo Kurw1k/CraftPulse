@@ -1,5 +1,5 @@
 /**
- * Локализация CraftPulse.
+ * Локализация ServerCraft.
  *
  * Русские строки интерфейса используются как идентификаторы сообщений
  * (подход gettext): для русского языка возвращается исходная строка,
@@ -120,12 +120,12 @@ const EN: Record<string, string> = {
     'CURSEFORGE_KEY_REQUIRED:To search on CurseForge, add an API key in the app settings',
   'Canvas не публикует сборки для Minecraft {version}':
     'Canvas does not publish builds for Minecraft {version}',
-  'CraftPulse определяет системные JVM и умеет скачивать Eclipse Temurin в папку runtimes.':
-    'CraftPulse detects system JVMs and can download Eclipse Temurin into the runtimes folder.',
-  'CraftPulse — лаунчер и менеджер Minecraft-серверов.':
-    'CraftPulse — a Minecraft server launcher and manager.',
-  'CraftPulse — локальный менеджер Minecraft-серверов.':
-    'CraftPulse — a local Minecraft server manager.',
+  'ServerCraft определяет системные JVM и умеет скачивать Eclipse Temurin в папку runtimes.':
+    'ServerCraft detects system JVMs and can download Eclipse Temurin into the runtimes folder.',
+  'ServerCraft — лаунчер и менеджер Minecraft-серверов.':
+    'ServerCraft — a Minecraft server launcher and manager.',
+  'ServerCraft — локальный менеджер Minecraft-серверов.':
+    'ServerCraft — a local Minecraft server manager.',
   'CurseForge требует API-ключ — добавьте его в настройках приложения.':
     'CurseForge requires an API key — add it in the app settings.',
   'DOWNLOAD_UNAVAILABLE:Автор мода запретил стороннее скачивание на CurseForge — установите файл вручную':
@@ -202,10 +202,10 @@ const EN: Record<string, string> = {
     'Online mode disabled — pirated clients will be able to connect',
   'PORT_IN_USE:Порт {port} уже занят другим сервером':
     'PORT_IN_USE:Port {port} is already in use by another server',
-  'PORT_IN_USE:Порт {port} уже занят другим сервером CraftPulse':
-    'PORT_IN_USE:Port {port} is already in use by another CraftPulse server',
-  'Paper, Purpur, Folia, Fabric, Forge, NeoForge, Mohist, Banner, Magma, Sponge или прокси Velocity / BungeeCord / Waterfall — выберите ядро, версию и CraftPulse установит всё сам.':
-    'Paper, Purpur, Folia, Fabric, Forge, NeoForge, Mohist, Banner, Magma, Sponge, or a Velocity / BungeeCord / Waterfall proxy — pick a core and version, and CraftPulse will set up everything.',
+  'PORT_IN_USE:Порт {port} уже занят другим сервером ServerCraft':
+    'PORT_IN_USE:Port {port} is already in use by another ServerCraft server',
+  'Paper, Purpur, Folia, Fabric, Forge, NeoForge, Mohist, Banner, Magma, Sponge или прокси Velocity / BungeeCord / Waterfall — выберите ядро, версию и ServerCraft установит всё сам.':
+    'Paper, Purpur, Folia, Fabric, Forge, NeoForge, Mohist, Banner, Magma, Sponge, or a Velocity / BungeeCord / Waterfall proxy — pick a core and version, and ServerCraft will set up everything.',
   'Pufferfish не публикует сборки для Minecraft {version}':
     'Pufferfish does not publish builds for Minecraft {version}',
   'SpongeForge {version} не содержит версию Forge':
@@ -268,15 +268,15 @@ const EN: Record<string, string> = {
   'Все {noun} актуальны': 'All {noun} are up to date',
   'Все изменения сохранены': 'All changes saved',
   'Все ключи файла покрыты редактором выше.': 'All file keys are covered by the editor above.',
-  'Все файлы CraftPulse хранятся изолированно от других лаунчеров и Minecraft.':
-    'All CraftPulse files are stored separately from other launchers and Minecraft.',
+  'Все файлы ServerCraft хранятся изолированно от других лаунчеров и Minecraft.':
+    'All ServerCraft files are stored separately from other launchers and Minecraft.',
   'Вы используете пиратский лаунчер?': 'Are you using a pirated launcher?',
   'Выберите версию Minecraft': 'Select a Minecraft version',
   'Выберите версию из списка': 'Select a version from the list',
   'Выберите сервер в списке слева или создайте новый.':
     'Select a server on the left or create a new one.',
-  'Выберите ядро, версию и параметры — CraftPulse скачает и настроит всё сам.':
-    'Choose a core, version, and options — CraftPulse will download and configure everything.',
+  'Выберите ядро, версию и параметры — ServerCraft скачает и настроит всё сам.':
+    'Choose a core, version, and options — ServerCraft will download and configure everything.',
   'Выбранная версия не принадлежит этому проекту':
     'The selected version does not belong to this project',
   'Выбранное ядро не поддерживает моды': 'The selected core does not support mods',
@@ -294,8 +294,8 @@ const EN: Record<string, string> = {
     'Minecraft {version} requires Java {major} or newer.',
   'Для этого ядра сборка определяется автоматически.':
     'For this core, the build is selected automatically.',
-  'До 2000 символов, хранится только в CraftPulse.':
-    'Up to 2000 characters, stored only in CraftPulse.',
+  'До 2000 символов, хранится только в ServerCraft.':
+    'Up to 2000 characters, stored only in ServerCraft.',
 
   'Добавить': 'Add',
   'Добавить параметр': 'Add property',
@@ -304,12 +304,12 @@ const EN: Record<string, string> = {
   'Доступны обновления: {count}': 'Updates available: {count}',
   'Если вы играете через пиратский лаунчер, отключите online mode — иначе подключение будет отклонено.':
     'If you play through a pirated launcher, disable online mode — otherwise the connection will be rejected.',
-  'Если для версии Minecraft нет подходящей JVM, CraftPulse загрузит Temurin.':
-    'If no suitable JVM is available for the Minecraft version, CraftPulse will download Temurin.',
+  'Если для версии Minecraft нет подходящей JVM, ServerCraft загрузит Temurin.':
+    'If no suitable JVM is available for the Minecraft version, ServerCraft will download Temurin.',
   'Есть запущенные серверы Minecraft.': 'There are running Minecraft servers.',
   'Есть несохранённые изменения': 'There are unsaved changes',
   'Журнал установки': 'Installation log',
-  'Загрузка CraftPulse…': 'Loading CraftPulse…',
+  'Загрузка ServerCraft…': 'Loading ServerCraft…',
   'Загрузка версий {loader}…': 'Loading {loader} versions…',
   'Загрузка версий из {source}…': 'Loading versions from {source}…',
   'Загрузка каталога {source}…': 'Loading the {source} catalog…',
@@ -414,15 +414,15 @@ const EN: Record<string, string> = {
   'Обновлено: {name}{version}': 'Updated: {name}{version}',
   'Обновлено: {updated}, ошибок: {failed} — {first}':
     'Updated: {updated}, errors: {failed} — {first}',
-  'Общие параметры CraftPulse, одинаковые для всех серверов.':
-    'Shared CraftPulse options that apply to all servers.',
+  'Общие параметры ServerCraft, одинаковые для всех серверов.':
+    'Shared ServerCraft options that apply to all servers.',
   'Ожидание…': 'Waiting…',
   'Опасная зона': 'Danger zone',
   'Оперативная память': 'RAM',
   'Определение подходящей версии Java…': 'Detecting a suitable Java version…',
   'Основные параметры': 'Basic settings',
-  'Оставьте пустым, чтобы CraftPulse выбрал свободный порт начиная с 25565.':
-    'Leave empty to let CraftPulse choose a free port starting at 25565.',
+  'Оставьте пустым, чтобы ServerCraft выбрал свободный порт начиная с 25565.':
+    'Leave empty to let ServerCraft choose a free port starting at 25565.',
   'Оставьте пустым, чтобы слушать все интерфейсы.': 'Leave empty to listen on all interfaces.',
   'Останавливается…': 'Stopping…',
   'Остановить': 'Stop',
@@ -432,8 +432,8 @@ const EN: Record<string, string> = {
   'Отключить online mode': 'Disable online mode',
   'Отключить файл': 'Disable file',
   'Отключён': 'Disabled',
-  'Откройте «{tab}» и установите {noun} — CraftPulse запомнит источник и версию. Вручную добавленные .jar тоже появятся здесь.':
-    'Open “{tab}” and install {noun} — CraftPulse will remember the source and version. Manually added .jar files will also appear here.',
+  'Откройте «{tab}» и установите {noun} — ServerCraft запомнит источник и версию. Вручную добавленные .jar тоже появятся здесь.':
+    'Open “{tab}” and install {noun} — ServerCraft will remember the source and version. Manually added .jar files will also appear here.',
   'Открыть': 'Open',
   'Открыть Minecraft EULA в браузере': 'Open the Minecraft EULA in a browser',
   'Открыть «{name}»': 'Open “{name}”',
@@ -486,9 +486,9 @@ const EN: Record<string, string> = {
   'Подготовка сервера «{name}»…': 'Preparing server “{name}”…',
   'Подставляется автоматически по ядру и версии. Можно изменить — кириллица поддерживается.':
     'Filled in automatically based on the core and version. You can change it — Cyrillic is supported.',
-  'Подтвердите согласие — CraftPulse запишет': 'Confirm your acceptance — CraftPulse will write',
-  'Подходящая Java не найдена — CraftPulse скачает её автоматически при запуске.':
-    'No suitable Java found — CraftPulse will download it automatically on start.',
+  'Подтвердите согласие — ServerCraft запишет': 'Confirm your acceptance — ServerCraft will write',
+  'Подходящая Java не найдена — ServerCraft скачает её автоматически при запуске.':
+    'No suitable Java found — ServerCraft will download it automatically on start.',
   'Подходящая Java не найдена — она будет скачана автоматически.':
     'No suitable Java found — it will be downloaded automatically.',
   'Подходящая Java не найдена, а автозагрузка отключена. Установите её ниже.':
@@ -513,8 +513,8 @@ const EN: Record<string, string> = {
   'Порог сжатия сети': 'Network compression threshold',
   'Порт': 'Port',
   'Порт RCON': 'RCON port',
-  'Порт {port} уже занят другим сервером CraftPulse':
-    'Port {port} is already in use by another CraftPulse server',
+  'Порт {port} уже занят другим сервером ServerCraft':
+    'Port {port} is already in use by another ServerCraft server',
   'Порт должен быть в диапазоне 1–65535': 'Port must be in the range 1–65535',
   'Порт должен быть целым числом от 1 до 65535':
     'Port must be an integer from 1 to 65535',
@@ -659,8 +659,8 @@ const EN: Record<string, string> = {
     'The selected version has no file available for download',
   'У проекта нет доступного файла для скачивания':
     'The project has no file available for download',
-  'Удаление стирает папку сервера: мир, конфигурации, моды и логи CraftPulse для этого сервера.':
-    'Deletion erases the server folder: the world, configs, mods, and CraftPulse logs for this server.',
+  'Удаление стирает папку сервера: мир, конфигурации, моды и логи ServerCraft для этого сервера.':
+    'Deletion erases the server folder: the world, configs, mods, and ServerCraft logs for this server.',
   'Удалить': 'Delete',
   'Удалить «{name}» навсегда?': 'Delete “{name}” permanently?',
   'Удалить сервер': 'Delete server',

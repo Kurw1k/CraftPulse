@@ -3,13 +3,13 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 
-export const APP_ID = 'com.craftpulse.launcher'
-export const APP_NAME = 'CraftPulse'
+export const APP_ID = 'com.ServerCraft.launcher'
+export const APP_NAME = 'ServerCraft'
 
 /**
  * Root layout (per platform, mirrors Prism/TLauncher style isolation):
- *  - Windows: %APPDATA%/CraftPulse
- *  - Linux:   ~/.config/CraftPulse
+ *  - Windows: %APPDATA%/ServerCraft
+ *  - Linux:   ~/.config/ServerCraft
  */
 export const PATHS = {
   root: path.join(app.getPath('appData'), APP_NAME),
@@ -28,9 +28,9 @@ PATHS.logs = path.join(PATHS.root, 'logs')
 /**
  * Кэш приложения (манифесты, списки версий, иконки и временные загрузки)
  * хранится в системной папке кэша, а не внутри versions/.
- *  - Windows: %LOCALAPPDATA%/CraftPulse/cache;
- *  - Linux:   $XDG_CACHE_HOME/CraftPulse или ~/.cache/CraftPulse;
- *  - macOS:   ~/Library/Caches/CraftPulse.
+ *  - Windows: %LOCALAPPDATA%/ServerCraft/cache;
+ *  - Linux:   $XDG_CACHE_HOME/ServerCraft или ~/.cache/ServerCraft;
+ *  - macOS:   ~/Library/Caches/ServerCraft.
  */
 function resolveCacheDir(): string {
   const home = os.homedir()
@@ -47,10 +47,10 @@ function resolveCacheDir(): string {
 
 PATHS.cache = resolveCacheDir()
 
-const LEGACY_APP_NAMES = ['CraftDeck', 'craftdeck']
+const LEGACY_APP_NAMES = ['CraftPulse', 'craftpulse', 'CraftDeck', 'craftdeck']
 
 /**
- * Переносит данные из папки прежнего бренда CraftDeck в CraftPulse,
+ * Переносит данные из папок прежних брендов CraftPulse и CraftDeck в ServerCraft,
  * чтобы после переименования лаунчера серверы и настройки остались на месте.
  */
 export function migrateLegacyData(): void {
@@ -71,7 +71,7 @@ export function migrateLegacyData(): void {
       try {
         fs.renameSync(legacyRoot, PATHS.root)
       } catch {
-        // Если папка CraftPulse уже создана Electron, аккуратно дополняем её данными.
+        // Если папка ServerCraft уже создана Electron, аккуратно дополняем её данными.
         fs.cpSync(legacyRoot, PATHS.root, {
           recursive: true,
           force: false,
@@ -81,7 +81,7 @@ export function migrateLegacyData(): void {
       return
     }
   } catch (error) {
-    console.warn('[paths] failed to migrate legacy CraftDeck data:', error)
+    console.warn('[paths] failed to migrate legacy data:', error)
   }
 }
 

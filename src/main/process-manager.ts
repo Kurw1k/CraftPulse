@@ -45,7 +45,7 @@ function emitOutput(serverId: string, data: string, stream: ServerOutputEvent['s
 }
 
 function systemLine(serverId: string, message: string): void {
-  emitOutput(serverId, `\u001b[36m[CraftPulse]\u001b[0m ${message}\r\n`)
+  emitOutput(serverId, `\u001b[36m[ServerCraft]\u001b[0m ${message}\r\n`)
 }
 
 function runningIds(): string[] {

@@ -297,7 +297,7 @@ export function SettingsTab({
           <Field
             label={t('Заметки')}
             className="md:col-span-2"
-            hint={t('До 2000 символов, хранится только в CraftPulse.')}
+            hint={t('До 2000 символов, хранится только в ServerCraft.')}
           >
             <textarea
               value={form.notes}
@@ -434,7 +434,7 @@ export function SettingsTab({
               compatibleRuntime
                 ? undefined
                 : settings?.autoDownloadJava
-                  ? t('Подходящая Java не найдена — CraftPulse скачает её автоматически при запуске.')
+                  ? t('Подходящая Java не найдена — ServerCraft скачает её автоматически при запуске.')
                   : t('Подходящая Java не найдена, а автозагрузка отключена. Установите её ниже.')
             }
           >
@@ -452,7 +452,7 @@ export function SettingsTab({
               {runtimes.map((runtime) => (
                 <option key={runtime.path} value={runtime.path}>
                   Java {runtime.major} · {runtime.vendor} ·{' '}
-                  {runtime.source === 'downloaded' ? 'CraftPulse' : t('система')}
+                  {runtime.source === 'downloaded' ? 'ServerCraft' : t('система')}
                 </option>
               ))}
             </select>
@@ -503,7 +503,7 @@ export function SettingsTab({
                 <span className="shrink-0 font-semibold text-slate-300">Java {runtime.major}</span>
                 <span className="truncate font-mono text-slate-600">{runtime.path}</span>
                 <span className="ml-auto shrink-0 chip text-[10px]">
-                  {runtime.source === 'downloaded' ? 'CraftPulse' : t('система')}
+                  {runtime.source === 'downloaded' ? 'ServerCraft' : t('система')}
                 </span>
               </div>
             ))
@@ -621,7 +621,7 @@ export function SettingsTab({
 
       <Section
         title={t('Интерфейс')}
-        description={t('Общие параметры CraftPulse, одинаковые для всех серверов.')}
+        description={t('Общие параметры ServerCraft, одинаковые для всех серверов.')}
       >
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.05] bg-ink-950/40 px-4 py-3">
           <div className="min-w-0">
@@ -649,7 +649,7 @@ export function SettingsTab({
       <Section
         title={t('Опасная зона')}
         description={t(
-          'Удаление стирает папку сервера: мир, конфигурации, моды и логи CraftPulse для этого сервера.'
+          'Удаление стирает папку сервера: мир, конфигурации, моды и логи ServerCraft для этого сервера.'
         )}
       >
         {!deleteArmed ? (

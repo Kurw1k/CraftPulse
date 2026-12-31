@@ -54,7 +54,7 @@ export function Sidebar({
           <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-accent shadow-[0_0_10px_rgba(74,222,128,0.9)]" />
         </div>
         <div className="min-w-0">
-          <h1 className="text-[15px] font-bold tracking-tight text-slate-100">CraftPulse</h1>
+          <h1 className="text-[15px] font-bold tracking-tight text-slate-100">ServerCraft</h1>
           <p className="text-[11px] font-medium text-slate-500">Minecraft server launcher</p>
         </div>
       </div>

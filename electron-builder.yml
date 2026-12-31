@@ -1,5 +1,5 @@
-appId: com.craftpulse.launcher
-productName: CraftPulse
+appId: com.ServerCraft.launcher
+productName: ServerCraft
 copyright: Copyright © 2026 Kurw1k
 directories:
   buildResources: build
@@ -25,7 +25,7 @@ nsis:
   perMachine: false
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
-  shortcutName: CraftPulse
+  shortcutName: ServerCraft
 linux:
   icon: icon.png
   target:
@@ -37,9 +37,9 @@ linux:
   artifactName: ${productName}-${version}-${arch}.${ext}
   desktop:
     entry:
-      Name: CraftPulse
+      Name: ServerCraft
       Comment: Minecraft server launcher
-      StartupWMClass: craftpulse
+      StartupWMClass: servercraft
 mac:
   category: Utilities
   target:
